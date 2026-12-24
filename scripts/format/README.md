@@ -415,3 +415,15 @@ Tarek Najem
 # Tool
 
 Jenin FontAwesome Repository Format Tool
+
+---
+
+# Analyzer Messages Gate
+
+`verify-analyzers.ps1` performs a non-incremental Release build with one SARIF log per project/TFM and fails when any active analyzer diagnostic remains, including `Message`/`Suggestion` severity. Run it after every completed task:
+
+```powershell
+pwsh scripts/format/verify-analyzers.ps1
+```
+
+Pass `-Solution <file>` when the repository has more than one solution file and `-Restore` when dependencies have not been restored yet.

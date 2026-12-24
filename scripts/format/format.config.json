@@ -5,7 +5,7 @@
 
     "dotnet": {
         "verbosity": "diagnostic",
-        "severity": "warn"
+        "severity": "info"
     },
 
     "commands": {
