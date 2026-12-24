@@ -72,7 +72,7 @@ public class ReducedMotionCssTests {
             directory = directory.Parent;
         }
 
-        directory.Should().NotBeNull("Could not locate the repository root (Jenin.FontAwesome.Blazor.slnx).");
+        directory.Should().Exist("Could not locate the repository root (Jenin.FontAwesome.Blazor.slnx).");
         return directory!.FullName;
     }
 

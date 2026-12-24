@@ -55,7 +55,7 @@ public class PublicApiBaselineTests {
             dir = dir.Parent;
         }
 
-        dir.Should().NotBeNull("Could not locate the repository root (Jenin.FontAwesome.Blazor.slnx).");
+        dir.Should().Exist("Could not locate the repository root (Jenin.FontAwesome.Blazor.slnx).");
 
         return Path.Combine(dir!.FullName, BASELINE_REPO_RELATIVE_PATH.Replace('/', Path.DirectorySeparatorChar));
     }

@@ -17,7 +17,7 @@ public class StaticAssetTests {
             directory = directory.Parent;
         }
 
-        directory.Should().NotBeNull("Could not locate the repository root.");
+        directory.Should().Exist("Could not locate the repository root.");
 
         return directory!.FullName;
     }
