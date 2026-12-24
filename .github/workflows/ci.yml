@@ -85,7 +85,11 @@ jobs:
         run: dotnet restore Jenin.FontAwesome.Blazor.slnx
 
       - name: Verify formatting
-        run: dotnet format Jenin.FontAwesome.Blazor.slnx --verify-no-changes --no-restore
+        run: dotnet format Jenin.FontAwesome.Blazor.slnx --verify-no-changes --severity info --no-restore
+
+      - name: Analyzer messages gate
+        shell: pwsh
+        run: pwsh ./scripts/format/verify-analyzers.ps1
 
   build-and-test:
 
